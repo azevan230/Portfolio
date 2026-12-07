@@ -1454,6 +1454,10 @@
     justify-content: space-between;
     align-items: center;
     }
+a {
+  text-decoration: none; 
+  color: inherit;        
+}
 
 
     </style>
@@ -1477,11 +1481,11 @@
             <div class="contact-info">
                 <div class="contact-item">
                     <i class="fas fa-phone"></i>
-                    <span>06 25 60 39 48</span>
+                    <a href="tel:+33625603948" ><span>06 25 60 39 48</span></a>
                 </div>
                 <div class="contact-item">
                     <i class="fas fa-envelope"></i>
-                    <span>evankieffer@gmail.com</span>
+                    <a href="mailto:evankieffer@gmail.com" ><span>evankieffer@gmail.com</span></a>
                 </div>
                 <div class="contact-item">
                     <i class="fas fa-map-marker-alt"></i>
@@ -1526,7 +1530,7 @@
                     <h3 style="margin-top: 30px;">Diplômes</h3>
 
                     <ul style="margin-left: 20px; margin-top: 10px;">
-                         <li>BTS SIO (Service Informatique au Organisation) option SLAM a l'ESUPEC de cholet</li>
+                         <li>BTS SIO (Service Informatique aux Organisations) option SLAM (Solutions Logicielles et Applications Métiers) à l'ESUPEC de Cholet</li>
                         <li>Bac professionnel SN (Systèmes Numériques) option RISC (Réseaux Informatiques et Systèmes
                             Communicants) au lycée Saint-Gabriel à Saint-Laurent-Sur-Sèvre</li>
                     </ul>
@@ -1698,8 +1702,8 @@
                         <img src="images/pixelArt.png" class="art-image"></img>
                     </div>
                     <div class="gallery-overlay">
-                        <h4>pixel art démon</h4>
-                        <p>prototype d'ennemie pour un jeu fait sur aseprite</p>
+                        <h4>Pixel Art Démon</h4>
+                        <p>prototype d'ennemi pour un jeu fait sur aseprite</p>
                     </div>
                 </div>
                 <div class="gallery-item fade-in">
@@ -1725,7 +1729,7 @@
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-content">
-                        <div class="timeline-date">Janvier 2026 (SIO 1ère année)</div>
+                        <div class="timeline-date">Janvier 2026 (SIO 2ème année)</div>
                         <h3>Pixel Butter - Developpeur de Jeu</h3>
                         <p>Développement Unity en C# sur le jeu mobile Kitiiies.</p>
                         <span class="timeline-caption">durée: 6 semaines</span>
@@ -1787,11 +1791,11 @@
                 <div class="contact-info" style="margin-top: 30px;">
                     <div class="contact-item fade-in">
                         <i class="fas fa-phone"></i>
-                        <span>06 25 60 39 48</span>
+                        <a href="tel:+33625603948" ><span >06 25 60 39 48</span></a>
                     </div>
                     <div class="contact-item fade-in">
                         <i class="fas fa-envelope"></i>
-                        <span>evankieffer@gmail.com</span>
+                        <a href="mailto:evankieffer@gmail.com"><span>evankieffer@gmail.com</span></a>
                     </div>
                 </div>
                 <div class="social-links">
@@ -1989,7 +1993,7 @@
         const games = [
             {
                 title: "I'm not Dave",
-                description: "Jeu créé pour la Brackeys Game Jam 2023.2 en équipe composé de 4 personnes. Un jeu de pêche au harpon.",
+                description: " Jeu créé pour la Brackeys Game Jam 2023.2 en équipe composée de 4 personnes. Un jeu de pêche au harpon.",
                 details: "I'm not Dave est un jeu créé pour la Brackeys Game Jam 2023.2, dont le thème était « diving deeper ». Dans ce jeu, vous devez plonger dans l'océan pour trouver des trésors et collecter des poissons pour les vendre et améliorer votre équipement. Mais attention à votre oxygène et ne vous laissez pas abattre !",
                 link: "https://rhuminou.itch.io/im-not-dave",
                 icon: "fa-solid fa-fish",
@@ -2013,8 +2017,8 @@
             },
             {
                 title: "Break the Loop",
-                description: "Jeu créé pour la GMTK Game Jam 2025. Un jeu ou l'on doit battre un donjon et sortir d'une boucle infinis.",
-                details: "Créer pour la GMTK Game Jam 2025, un jeu d'action où le joueur se transforme en chaque monstre qu'il tue.",
+                description: "Jeu créé pour la GMTK Game Jam 2025. Un jeu ou l'on doit battre un donjon et sortir d'une boucle infinie.",
+                details: "Créé pour la GMTK Game Jam 2025, un jeu d'action où le joueur se transforme en chaque monstre qu'il tue.",
                 link: "https://ydra.itch.io/break-the-loop",
                 icon: "fas fa-infinity",
                 image: "break-the-loop.png"
@@ -2038,7 +2042,7 @@
             {
                 title: "Spider Tron",
                 description: "Un jeu inspiré de tron avec comme feature de pouvoir escalader les murs",
-                details: "Développement d'un jeu tron like pour l'unreal week créer dans le cadre scolaire, nous avions une semaine avec un groupe de 2 3D artist et d'un developeur pour refaire un jeu sur unreal (c'est aussi mon 1er jeu fait sur unreal engine)'",
+                details: "Développement d'un jeu tron like pour l'unreal week créé dans le cadre scolaire, nous avions une semaine avec un groupe de 2 3D artist et moi même pour refaire un jeu sur unreal (c'est aussi mon 1er jeu fait sur unreal engine)'",
                 link: "https://ydra.itch.io/spider-tron",
                 icon: "fas fa-spider",
                 video: "GameplaySpiderTron.mp4"
@@ -2130,7 +2134,7 @@
                 description: "Développement d'un bot Discord personnalisé avec système de RPG tour par tour en Python.",
                 details: `
                     <div class="project-details">
-                        <p>Création d'un bot Discord complet avec un système de jeu de rôle (RPG) tour par tour. Les joueurs peuvent obtenir des personnages, combattre entres eux et améliorer leurs équipements. (en cour de finition)</p>
+                        <p>Création d'un bot Discord complet avec un système de jeu de rôle (RPG) tour par tour. Les joueurs peuvent obtenir des personnages, combattre entres eux et améliorer leurs équipements. (non terminé)</p>
                         
                         <div class="tech-stack">
                             <span class="tech-tag">Python</span>
