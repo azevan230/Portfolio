@@ -2369,6 +2369,7 @@
         const closeModal = document.querySelectorAll('.close-modal');
 
         function openGameModal(game) {
+            modalTitle.textContent = game.title;
             modalContent.innerHTML = `
     <p><strong>Description :</strong> ${game.details}</p>
     <p><strong>Lien :</strong> 
